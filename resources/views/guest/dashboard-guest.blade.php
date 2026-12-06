@@ -78,7 +78,7 @@
 
         <div class="col-lg-5">
           <div class="hero-img-card">
-            <img src="{{ asset('assets-guest/images/kucing-anjing.png') }}" alt="Ilustrasi kucing dan anjing" style="max-width: 100%;" onerror="this.src='https://cdn-icons-png.flaticon.com/512/562/562678.png'">
+            <img src="{{ asset('assets-admin/images/kantinku.png') }}" alt="Kantinku Preview" onerror="this.src='https://cdn-icons-png.flaticon.com/512/562/562678.png'">
             <h5 class="fw-bold text-dark mb-1">Kantinku</h5>
             <p class="text-muted small mb-0">Sistem Manajemen Terintegrasi & Real-time</p>
           </div>

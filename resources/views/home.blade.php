@@ -23,11 +23,11 @@
             <li>✔ Tanpa antre lama</li><li>✔ Dokter berpengalaman</li><li>✔ Notifikasi status booking</li>
         </ul>
     </div>
-    <div class="relative">
-        <div class="mx-auto aspect-[360/220] w-full max-w-md rounded-3xl bg-white p-4 shadow-sm">
+    <div class="relative w-full">
+        <div class="w-full min-h-[380px] md:min-h-[460px] rounded-3xl bg-white p-4 shadow-sm flex items-center justify-center overflow-hidden">
             @include('partials.pets-illustration')
         </div>
-        <div class="absolute -bottom-4 left-4 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-sm">
+        <div class="absolute -bottom-5 left-4 right-4 md:right-auto rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-sm">
             <p class="font-semibold text-slate-800">Jam buka: {{ config('clinic.hours') }}</p>
             <p class="text-slate-500">Jl. Kayangan No.29, Limbungan Baru, Rumbai, Kota Pekanbaru</p>
         </div>
