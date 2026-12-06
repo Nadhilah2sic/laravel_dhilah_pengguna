@@ -29,7 +29,7 @@
         </div>
         <div class="absolute -bottom-4 left-4 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-sm">
             <p class="font-semibold text-slate-800">Jam buka: {{ config('clinic.hours') }}</p>
-            <p class="text-slate-500">{{ config('clinic.address') }}</p>
+            <p class="text-slate-500">Jl. Kayangan No.29, Limbungan Baru, Rumbai, Kota Pekanbaru</p>
         </div>
     </div>
 </section>
