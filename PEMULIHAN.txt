@@ -1,0 +1,28 @@
+Pemulihan project Laravel
+==========================
+
+Project ini disusun dari snapshot Git terbaru yang tersedia (commit 0dbe134).
+Folder salinan berakhiran '- Copy' dan duplikasi project bertingkat tidak disertakan.
+
+File .env asli disertakan bila tersedia. Jangan membagikan file .env karena dapat
+berisi kredensial database atau secret aplikasi.
+
+Folder vendor tidak disertakan agar arsip lebih ringan dan menghindari duplikasi.
+Setelah ekstrak, jalankan:
+  composer install
+  npm install
+  php artisan key:generate   (hanya jika APP_KEY kosong)
+  php artisan migrate        (pastikan database sudah dikonfigurasi)
+  npm run build
+
+Jangan jalankan migrate sebelum memastikan konfigurasi database dan backup data.
+
+Catatan pemeriksaan:
+- Kode utama berasal dari commit Git terbaru: 0dbe134 (memperbaiki eror pada booking).
+- Pemeriksaan sintaks PHP: seluruh 187 file PHP lolos php -l.
+- Ada varian BookingController lain dengan tambahan HTTP request ke aplikasi Admin.
+  Varian itu disimpan di _recovery_review sebagai kandidat, bukan diaktifkan, karena
+  konfigurasi services.admin_api yang dibutuhkan tidak ditemukan pada project utama.
+  Mengaktifkannya tanpa konfigurasi dapat menyebabkan booking gagal.
+- File duplikat tidak otomatis digabung; versi yang tidak terlacak tidak dianggap
+  lebih benar hanya karena lebih baru atau lebih panjang.
