@@ -7,6 +7,8 @@
     <h1 class="text-2xl font-bold text-slate-900">Data Hewan</h1>
     <p class="text-sm text-slate-500">Kelola hewan peliharaan Anda agar booking lebih cepat.</p>
 
+    <a href="{{ route('dashboard') }}" class="btn btn-outline mt-3">← Kembali</a>
+
     <div class="mt-6 grid gap-4 lg:grid-cols-3">
         <div class="space-y-3 lg:col-span-2">
             @forelse ($pets as $pet)
