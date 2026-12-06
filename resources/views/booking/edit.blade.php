@@ -58,7 +58,7 @@
 
         <div class="flex justify-end gap-2 pt-2">
             <a href="{{ route('booking.show', $booking) }}" class="btn btn-outline">Batal</a>
-            <button class="btn btn-primary">Simpan Perubahan</button>
+            <button class="btn btn-primary">Simpan</button>
         </div>
     </form>
 </div>

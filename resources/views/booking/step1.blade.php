@@ -82,7 +82,7 @@
 
             <div class="mt-5 flex justify-between">
                 <a href="{{ route('dashboard') }}" class="btn btn-outline">Batal</a>
-                <button class="btn btn-primary">Lanjutkan →</button>
+                <button class="btn btn-primary">Lanjutkan</button>
             </div>
         </div>
 

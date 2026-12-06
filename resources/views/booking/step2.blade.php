@@ -57,7 +57,7 @@
 
             <div class="mt-5 flex justify-between">
                 <a href="{{ route('booking.create') }}" class="btn btn-outline">← Kembali</a>
-                <button class="btn btn-primary" @disabled($doctors->isEmpty())>Lanjutkan →</button>
+                <button class="btn btn-primary" @disabled($doctors->isEmpty())>Lanjutkan</button>
             </div>
         </div>
 

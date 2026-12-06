@@ -59,7 +59,7 @@
                     <a href="https://wa.me/{{ config('clinic.whatsapp') }}?text={{ urlencode('Halo KHP Vet, saya ingin bertanya tentang booking '.$booking->code) }}" target="_blank" rel="noopener" class="btn btn-primary btn-block mt-4">Hubungi Klinik</a>
                     <form method="POST" action="{{ route('booking.cancel', $booking) }}" onsubmit="return confirm('Batalkan booking ini?')" class="mt-2">
                         @csrf
-                        <button class="btn btn-outline btn-block text-red-600">Batalkan Booking</button>
+                        <button class="btn btn-outline btn-block text-red-600">Batalkan Bookingan</button>
                     </form>
                 </div>
                 <div class="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-xs text-emerald-800">Booking Anda sudah disetujui. Harap tiba 10 menit sebelum jadwal.</div>
@@ -71,7 +71,7 @@
                     <a href="{{ route('booking.edit', $booking) }}" class="btn btn-primary btn-block mt-4">Ubah Jadwal / Keluhan</a>
                     <form method="POST" action="{{ route('booking.cancel', $booking) }}" onsubmit="return confirm('Batalkan booking ini?')" class="mt-2">
                         @csrf
-                        <button class="btn btn-outline btn-block text-red-600">Batalkan Booking</button>
+                        <button class="btn btn-outline btn-block text-red-600">Batalkan Bookingan</button>
                     </form>
                 </div>
 
@@ -92,7 +92,7 @@
                     @if ($booking->can_delete)
                         <form method="POST" action="{{ route('booking.destroy', $booking) }}" onsubmit="return confirm('Hapus booking ini dari riwayat?')" class="mt-2">
                             @csrf @method('DELETE')
-                            <button class="btn btn-outline btn-block text-red-600">Hapus dari Riwayat</button>
+                            <button class="btn btn-outline btn-block text-red-600">Hapus  Riwayat</button>
                         </form>
                     @endif
                 </div>

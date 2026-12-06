@@ -61,7 +61,7 @@
 
                 <form method="POST" action="{{ route('booking.store') }}" class="mt-4 space-y-2">
                     @csrf
-                    <button class="btn btn-primary btn-block">Kirim Booking</button>
+                    <button class="btn btn-primary btn-block">Kirim Bookingan</button>
                 </form>
                 <a href="{{ route('booking.schedule') }}" class="btn btn-outline btn-block mt-2">Kembali</a>
             </div>
